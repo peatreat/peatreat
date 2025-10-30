@@ -1,4 +1,4 @@
-# 🧠 Best Projects
+# 💻 Best Projects
 
 ### 🎧 [live-collab](https://github.com/peatreat/live-collab)  
 A Rust-based DAW plugin enabling real-time audio sharing between users via WebRTC.
