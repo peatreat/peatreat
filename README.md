@@ -1,16 +1,21 @@
-## Hi there 👋
+# 🧠 Best Projects
 
-<!--
-**peatreat/peatreat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎧 [live-collab](https://github.com/peatreat/live-collab)  
+A Rust-based DAW plugin enabling real-time audio sharing between users via WebRTC.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🕵️‍♂️ [hide-my-js](https://github.com/peatreat/hide-my-js)  
+A Rust-based JavaScript obfuscator featuring multiple AST-driven obfuscation passes.
+
+---
+
+### 🖥️ [SimpleVirtualizer](https://github.com/peatreat/SimpleVirtualizer)  
+A virtual machine that executes a custom x86-like instruction set.
+
+---
+
+### 🔎 [SigComparer](https://github.com/peatreat/SigComparer)  
+A command-line based application designed for finding unique binary sequences that exist in two files.
+
+---
