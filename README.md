@@ -1,7 +1,7 @@
 # 💻 Best Projects
 
-### 🎧 [live-collab](https://github.com/peatreat/live-collab)  
-A Rust-based DAW plugin enabling real-time audio sharing between users via WebRTC.
+### 🧩 [pe-split-map](https://github.com/peatreat/pe-split-map)  
+A Rust library for manually mapping 64-bit PE files with instruction and symbol splitting for advanced memory obfuscation.
 
 ---
 
@@ -12,6 +12,11 @@ A Rust-based JavaScript obfuscator featuring multiple AST-driven obfuscation pas
 
 ### 🖥️ [SimpleVirtualizer](https://github.com/peatreat/SimpleVirtualizer)  
 A virtual machine that executes a custom x86-like instruction set.
+
+---
+
+### 🎧 [live-collab](https://github.com/peatreat/live-collab)  
+A Rust-based DAW plugin enabling real-time audio sharing between users via WebRTC.
 
 ---
 
